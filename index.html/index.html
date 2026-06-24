@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゼロメンタル習得講座｜無料体験スターターガイド</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@600;800&display=swap');
+
+        :root {
+            --primary: #0f172a;
+            --accent: #14b8a6;
+            --soft-bg: #f8fafc;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "UD Digi Kyokasho N-R", "UD デジタル 教科書体 N-R", "Noto Sans JP", sans-serif;
+            background-color: var(--soft-bg);
+            color: #334155;
+            line-height: 1.8;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        .font-serif { font-family: 'Shippori Mincho', serif; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        }
+
+        .btn-gradient {
+            background: linear-gradient(135deg, #14b8a6 0%, #0d9488 100%);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn-gradient:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(20, 184, 166, 0.3);
+        }
+
+        .step-num {
+            width: 32px;
+            height: 32px;
+            background-color: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        /* スマホ向けのテキスト最適化 */
+        .text-balance {
+            text-wrap: balance;
+        }
+
+        .hidden-section { display: none; }
+        .fade-in { animation: fadeIn 0.6s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* 診断ラジオ */
+        .diag-option input:checked + .diag-label {
+            border-color: var(--accent);
+            background-color: #f0fdfa;
+            color: #0d9488;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <header class="bg-white border-b py-12 md:py-16 px-4 md:px-6 text-center shadow-sm">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-block px-4 py-1 bg-teal-50 text-teal-600 rounded-full text-[10px] font-bold tracking-[0.3em] uppercase mb-6">
+                Zero Mental Coaching Starter
+            </div>
+            <h1 class="text-2xl md:text-5xl font-serif font-black mb-8 text-slate-800 leading-snug md:leading-tight text-balance">
+                周りの人に振り回されない<br>「ニュートラルな私」になる
+            </h1>
+            <p class="text-slate-500 text-sm md:text-lg max-w-2xl mx-auto leading-relaxed px-2">
+                人間関係のストレスを減らし、自分らしく歩むために。<br>
+                プロコーチが使う「脳と心の仕組み」を、今すぐ無料で体験してみませんか？
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 md:px-5 mt-10 md:mt-12 space-y-16 md:space-y-20">
+
+        <!-- お悩みセクション -->
+        <section class="glass-card p-8 md:p-12 border-l-8 border-teal-500">
+            <h2 class="text-xl font-bold mb-6 flex items-center gap-2">
+                <i class="fas fa-question-circle text-teal-500"></i>
+                こんなお悩みありませんか？
+            </h2>
+            <ul class="space-y-4 text-sm md:text-base text-slate-600 font-medium">
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check text-teal-400 mt-1"></i>
+                    <span>職場の人間関係でストレスが溜まっている</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check text-teal-400 mt-1"></i>
+                    <span>夫婦関係がうまくいかない</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check text-teal-400 mt-1"></i>
+                    <span>子供が何を考えているのかわからない</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-check text-teal-400 mt-1"></i>
+                    <span>子供の受験・夫・友達などサポートの仕方がわからない</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Lesson 0 -->
+        <section class="fade-in">
+            <div class="text-center mb-10">
+                <h2 class="text-xl md:text-2xl font-bold flex flex-col md:flex-row items-center justify-center gap-1 md:gap-3">
+                    <span class="text-teal-500">Lesson 0:</span> 
+                    <span>なぜ今、ゼロメンタル・コーチングなのか？</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="glass-card p-8 text-center border-b-4 border-teal-500">
+                    <div class="mb-4 relative inline-block">
+                        <i class="fas fa-comment-dots text-3xl text-teal-500"></i>
+                        <i class="fas fa-lightbulb text-xs text-amber-400 absolute -right-1.5 -top-1"></i>
+                    </div>
+                    <h3 class="font-bold text-sm mb-3 text-slate-800">相手の話が理解できる</h3>
+                    <p class="text-xs text-slate-400">「なぜあの人はあんなことを言うの？」というイライラが納得に変わります。</p>
+                </div>
+                <div class="glass-card p-8 text-center border-b-4 border-teal-500">
+                    <i class="fas fa-heart-pulse text-3xl text-teal-500 mb-4"></i>
+                    <h3 class="font-bold text-sm mb-3 text-slate-800">会話のストレスが減る</h3>
+                    <p class="text-xs text-slate-400">感情に振り回されず、ニュートラルな状態で対話できるようになります。</p>
+                </div>
+                <div class="glass-card p-8 text-center border-b-4 border-teal-500">
+                    <i class="fas fa-users text-3xl text-teal-500 mb-4"></i>
+                    <h3 class="font-bold text-sm mb-3 text-slate-800">信頼され、相談が増える</h3>
+                    <p class="text-xs text-slate-400">あなたの「聴く力」が周りを癒やし、良好な関係性が自然に育まれます。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- スタイル診断 -->
+        <section class="glass-card p-6 md:p-16">
+            <div class="text-center mb-10 md:mb-12">
+                <h2 class="text-xl md:text-2xl font-bold font-serif mb-4 text-slate-800">1分でわかる！<br>コミュニケーションスタイル診断</h2>
+                <p class="text-xs text-slate-400">直感で一番当てはまるものを選んでください</p>
+            </div>
+
+            <div id="quiz-area" class="space-y-4">
+                <label class="diag-option block cursor-pointer group">
+                    <input type="radio" name="style" value="ora" class="hidden peer">
+                    <div class="diag-label p-5 md:p-6 border-2 border-slate-100 rounded-2xl group-hover:border-teal-100 transition-all flex items-center gap-4">
+                        <div class="w-10 h-10 bg-red-50 text-red-500 rounded-full flex items-center justify-center font-bold flex-shrink-0">A</div>
+                        <p class="text-sm font-bold text-slate-700">過程よりも結果。単刀直入に言うし、言われたい。</p>
+                    </div>
+                </label>
+                <label class="diag-option block cursor-pointer group">
+                    <input type="radio" name="style" value="nori" class="hidden peer">
+                    <div class="diag-label p-5 md:p-6 border-2 border-slate-100 rounded-2xl group-hover:border-teal-100 transition-all flex items-center gap-4">
+                        <div class="w-10 h-10 bg-amber-50 text-amber-500 rounded-full flex items-center justify-center font-bold flex-shrink-0">B</div>
+                        <p class="text-sm font-bold text-slate-700">楽しいことが大好き。ワクワクする未来を語りたい。</p>
+                    </div>
+                </label>
+                <label class="diag-option block cursor-pointer group">
+                    <input type="radio" name="style" value="unun" class="hidden peer">
+                    <div class="diag-label p-5 md:p-6 border-2 border-slate-100 rounded-2xl group-hover:border-teal-100 transition-all flex items-center gap-4">
+                        <div class="w-10 h-10 bg-blue-50 text-blue-500 rounded-full flex items-center justify-center font-bold flex-shrink-0">C</div>
+                        <p class="text-sm font-bold text-slate-700">みんなで仲良く。感謝を伝え合い、寄り添いたい。</p>
+                    </div>
+                </label>
+                <label class="diag-option block cursor-pointer group">
+                    <input type="radio" name="style" value="kotsu" class="hidden peer">
+                    <div class="diag-label p-5 md:p-6 border-2 border-slate-100 rounded-2xl group-hover:border-teal-100 transition-all flex items-center gap-4">
+                        <div class="w-10 h-10 bg-emerald-50 text-emerald-500 rounded-full flex items-center justify-center font-bold flex-shrink-0">D</div>
+                        <p class="text-sm font-bold text-slate-700">根拠と計画が大事。自分のペースで進めたい。</p>
+                    </div>
+                </label>
+            </div>
+
+            <div class="mt-10 text-center">
+                <button onclick="showMiniResult()" class="btn-gradient px-12 py-4 rounded-full text-white font-bold shadow-lg w-full md:w-auto">
+                    診断結果を確認する
+                </button>
+            </div>
+
+            <div id="mini-result" class="hidden-section mt-12 p-6 md:p-8 bg-teal-50 rounded-2xl border border-teal-100 animate-in">
+                <h3 class="text-lg font-bold text-teal-800 mb-4 text-center">あなたは「<span id="res-type">---</span>」タイプかも！</h3>
+                <p id="res-desc" class="text-sm text-teal-700 leading-loose"></p>
+            </div>
+        </section>
+
+        <!-- 傾聴術 -->
+        <section>
+            <div class="text-center mb-10">
+                <h2 class="text-xl md:text-2xl font-bold font-serif mb-4 text-slate-800">「聴く」ができるようになるコツ</h2>
+                <p class="text-slate-500 text-sm">あなたは普段、どの「きく」を使っていますか？</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="glass-card p-5 flex gap-4 md:gap-6 items-center border-l-8 border-slate-200">
+                    <div class="text-2xl md:text-3xl font-black text-slate-300">聞</div>
+                    <div>
+                        <h3 class="font-bold text-sm text-slate-700">Hear：受動的</h3>
+                        <p class="text-xs text-slate-400">自分の都合の良いことだけを耳に入れている状態。</p>
+                    </div>
+                </div>
+                <div class="glass-card p-5 flex gap-4 md:gap-6 items-center border-l-8 border-amber-300">
+                    <div class="text-2xl md:text-3xl font-black text-amber-500">訊</div>
+                    <div>
+                        <h3 class="font-bold text-sm text-slate-700">Ask：尋問的</h3>
+                        <p class="text-xs text-slate-400">自分の知りたいこと、聞きたいことを尋ねている状態。</p>
+                    </div>
+                </div>
+                <div class="glass-card p-5 flex gap-4 md:gap-6 items-center border-l-8 border-teal-500 bg-teal-50/30">
+                    <div class="text-2xl md:text-3xl font-black text-teal-600">聴</div>
+                    <div>
+                        <h3 class="font-bold text-sm text-slate-700">Listen：主体的</h3>
+                        <p class="text-xs text-teal-600 font-bold">相手の話したいことを、相手を主体に意識して聴く状態。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 bg-slate-900 text-white p-6 md:p-8 rounded-3xl">
+                <h4 class="text-teal-400 font-bold mb-6 flex items-center gap-2 text-sm md:text-base">
+                    <i class="fas fa-lightbulb"></i> 聴くことができるようになるコツ
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 text-sm">
+                    <div class="space-y-4">
+                        <div class="flex gap-4"><span class="step-num">1</span><p>アタマを「ニュートラル」にする</p></div>
+                        <div class="flex gap-4"><span class="step-num">2</span><p>話をさえぎらず、最後まで信じて待つ</p></div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex gap-4"><span class="step-num">3</span><p>「それで？」「他には？」と接続詞を添える</p></div>
+                        <div class="flex gap-4"><span class="step-num">4</span><p>否定やアドバイスを、あえて「しない」</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 受講された方の声 -->
+        <section class="fade-in">
+            <div class="text-center mb-10">
+                <h2 class="text-xl md:text-2xl font-bold font-serif text-slate-800">受講された方の声</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-4">
+                <div class="glass-card p-6 border-l-4 border-teal-500 bg-white shadow-sm">
+                    <p class="text-sm md:text-base text-slate-700 leading-relaxed italic">「今の自分を認められるようになり、周りからも肯定的に受け止められるようになった」</p>
+                </div>
+                <div class="glass-card p-6 border-l-4 border-teal-500 bg-white shadow-sm">
+                    <p class="text-sm md:text-base text-slate-700 leading-relaxed italic">「日常生活の中でコミュニケーションスキルが上がった」</p>
+                </div>
+                <div class="glass-card p-6 border-l-4 border-teal-500 bg-white shadow-sm">
+                    <p class="text-sm md:text-base text-slate-700 leading-relaxed italic">「子供が心配・・・が信頼できるようになった」</p>
+                </div>
+                <div class="glass-card p-6 border-l-4 border-teal-500 bg-white shadow-sm">
+                    <p class="text-sm md:text-base text-slate-700 leading-relaxed italic">「夫婦のコミュニケーションが取れるようになり、老後の暮らしが楽しくなった」</p>
+                </div>
+                <div class="glass-card p-6 border-l-4 border-teal-500 bg-white shadow-sm">
+                    <p class="text-sm md:text-base text-slate-700 leading-relaxed italic">「苦手な人はいるけど、嫌いな人がいなくなった」</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="text-center py-12 md:py-16 bg-white rounded-[2rem] md:rounded-[3rem] border border-slate-100 shadow-2xl relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 opacity-5 text-[10rem] md:text-[15rem] text-teal-500"><i class="fas fa-spa"></i></div>
+            
+            <div class="relative z-10 px-4 md:px-6">
+                <h2 class="text-2xl md:text-3xl font-black mb-8 font-serif leading-tight text-slate-800">
+                    もっと深く、自分を使いこなす<br class="md:hidden">技術を学びませんか？
+                </h2>
+                <p class="text-slate-500 mb-10 max-w-xl mx-auto leading-relaxed font-medium text-sm md:text-base">
+                    「ゼロメンタル・コーチング習得講座」本編では、今回のエッセンスに加え、全12章にわたるプログラムであなたの人間関係を根本から再構築します。
+                </p>
+
+                <div class="max-w-md mx-auto bg-slate-50 rounded-2xl p-6 mb-10 text-left border border-slate-200">
+                    <h3 class="font-bold text-slate-800 mb-4 border-b border-slate-200 pb-2 text-sm">講座で学ぶ内容（全12章）</h3>
+                    <div class="grid grid-cols-1 gap-y-2">
+                        <div class="flex items-center gap-2 text-xs md:text-sm text-slate-600">
+                            <i class="fas fa-check text-teal-500"></i> <span>自分の言葉で話す / 信頼関係と聴く</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs md:text-sm text-slate-600">
+                            <i class="fas fa-check text-teal-500"></i> <span>本音を聴く / ピグマリオンとゴーレムの会話</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs md:text-sm text-slate-600">
+                            <i class="fas fa-check text-teal-500"></i> <span>感情を聴く / 認める / 「質問をする」</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs md:text-sm text-slate-600">
+                            <i class="fas fa-check text-teal-500"></i> <span>相手の答えを引き出す / 行動しないときの対処法</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs md:text-sm text-slate-600">
+                            <i class="fas fa-check text-teal-500"></i> <span>相手を観察する / 相手に届く伝え方</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="pt-2">
+                        <p class="text-xs text-slate-400 font-bold mb-4 uppercase tracking-widest">— Special Offer —</p>
+                        <a href="https://k4wda98l.autosns.app/addfriend/s/xKN10lVyYX/@901rdefg" target="_blank" class="inline-flex items-center gap-3 bg-[#06C755] hover:bg-[#05b34c] text-white px-6 md:px-8 py-4 rounded-full font-bold transition-all shadow-lg active:scale-95 text-sm md:text-base">
+                            <i class="fab fa-line text-2xl"></i>
+                            <span>まずはゼロメンタル・コーチングを体験してみる</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="mt-24 py-16 border-t border-slate-200 text-center opacity-40 px-4">
+        <p class="text-[10px] font-black uppercase tracking-[0.2em] md:tracking-[0.5em] text-slate-500">&copy; ゼロメンタル習得講座</p>
+    </footer>
+
+    <script>
+        function showMiniResult() {
+            const selected = document.querySelector('input[name="style"]:checked');
+            if (!selected) {
+                alert("今のあなたに最も近いものを選んでください🌸");
+                return;
+            }
+
+            const type = selected.value;
+            let name = "";
+            let desc = "";
+
+            if (type === 'ora') {
+                name = "お殿様 (おらおら)";
+                desc = "あなたは決断が早く、結果を重視するリーダータイプ。周りのスピードにイライラしがちではありませんか？相手を尊重する「聴き方」を身につけると、組織や家庭の推進力がさらに加速します。";
+            } else if (type === 'nori') {
+                name = "お調子者 (ノリノリ)";
+                desc = "アイデア豊富で周囲を明るくする天才です。でも、飽きっぽかったり細かいことが苦手ではありませんか？自分のビジョンを正しく伝える「話し方」を学ぶことで、ファンをさらに増やせます。";
+            } else if (type === 'unun') {
+                name = "かまってちゃん (うんうん)";
+                desc = "誰よりも共感力が高く、人を大切にするあなた。でも、顔色を伺いすぎて疲れていませんか？「他人軸」から「自分軸」へ戻るためのニュートラル思考が、あなたを自由にしてくれます。";
+            } else {
+                name = "こだわりマイペース (コツコツ)";
+                desc = "論理的で正確。完璧主義な面があるあなたは、信頼度No.1です。でも、急な変更や曖昧な状況に戸惑いませんか？自分の「脳の取扱説明書」を知ることで、どんな状況でも動じない安定感を手に入れられます。";
+            }
+
+            document.getElementById('res-type').innerText = name;
+            document.getElementById('res-desc').innerText = desc;
+            document.getElementById('mini-result').classList.remove('hidden-section');
+            document.getElementById('diag-result') ? document.getElementById('diag-result').classList.remove('hidden-section') : null;
+            document.getElementById('mini-result').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>
